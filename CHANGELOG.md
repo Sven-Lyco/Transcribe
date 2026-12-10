@@ -2,6 +2,14 @@
 
 Changes to Transcribe, newest first. Each version matches a release tag `vX.Y.Z`; the release workflow copies the section of the tagged version into the GitHub release notes.
 
+## [1.3.1] – 2026-12-10
+
+### Changed
+- The Mac app ships updated libraries, among them mlx 0.32.5, NumPy 2.5.5, huggingface_hub 2.6.0 and PyObjC 13.1.
+
+### Security
+- filelock 4.3.3 in the Mac app fixes the advisories reported against earlier versions (for example CVE-2026-144349 and CVE-2026-144405). They concern lock files shared between users or on Windows and hardly affect the app, which runs locally for a single user.
+
 ## [1.3.0] – 2026-10-24
 
 ### New
